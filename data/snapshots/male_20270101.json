@@ -1,0 +1,13 @@
+{
+  "generated_at": "2027-01-01T06:20:31+00:00",
+  "channel": "male",
+  "new_books": [],
+  "high_reading": [],
+  "high_score": [],
+  "potential_new": [],
+  "metrics_note": {
+    "platform_rating": "番茄公开页未提供时显示暂无公开评分",
+    "tracking_days": "本项目连续快照中出现的天数，不是用户阅读时长或完读率",
+    "reading_change": "相对上一份快照的在读数变化"
+  }
+}
